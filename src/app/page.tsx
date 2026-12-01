@@ -60,6 +60,8 @@ export default async function HomePage() {
               </Link>
             </div>
           </div>
+
+          // Image
           <div className="relative aspect-[4/5] w-full rounded-2xl border border-crown-400/30 overflow-hidden md:block">
             <Image
               src="/images/V2.png"
